@@ -19,3 +19,5 @@ This project implements full monitoring for a Kubernetes application using Prome
 - Metrics automatically discovered via Kubernetes labels
 - Production-style monitoring setup used in real environments
 
+![Grafana Dashboard](./screenshots/grafana-dashboard.png)
+
